@@ -1,15 +1,15 @@
 {
-  "date": "November 16, 2026",
+  "date": "November 23, 2026",
   "titles": [
-    "\"Decision models\" emerge as a new, cheap model category built for agent loops, not chat",
-    "Frontier pricing splits hard: Gemini 4 Hydrogen pushes capability down-market while Claude Fable 5.2 pushes the ceiling up",
-    "Qwen4 Max lands, trailing the week's other flagships on third-party benchmarks",
-    "Gemini 4 Hydrogen and Claude Fable 5.2 reset the top of the price/capability curve",
-    "Gemini Decision 1 and China Mobile's JT-4.1 Flash both ship November 11",
-    "Meta ships Muse Ember 1.0",
-    "ElevenLabs ships Scribe v3 and a low-latency Live variant",
-    "MiniMax releases H3 Image",
-    "An unofficial \"uncensored\" DeepSeek V4.1 Flash fine-tune appears on trackers",
-    "A crowded, uneven release week for smaller labs"
+    "Dueling Proofs: An AI-Assisted and an All-Human Attempt at the Riemann Hypothesis, Released Hours Apart",
+    "OpenAI's Models Are Now Rewriting Real Chip Circuits — and AMD Is Shipping the Results",
+    "Runway Turns a Video-Generation Model Into an Open-Weight Robot Controller",
+    "OpenAI ships GPT-6.2 Astra and Sol",
+    "Google DeepMind launches Gemini 4 Neon, its fourth model in seven weeks",
+    "Anthropic's Nasdaq debut becomes the largest IPO in history",
+    "OpenAI's chief scientist proposes using pretraining loss as a shared AI safety speed limit",
+    "OpenAI's MedChemBench separates 'reading' chemistry from 'deciding' what to test",
+    "Microsoft releases Aion 1.0 Instruct, a 2.3B on-device model headed into Windows",
+    "OpenAI previews 'Sign in with ChatGPT' for third-party apps"
   ]
 }
