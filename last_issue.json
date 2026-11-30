@@ -1,15 +1,20 @@
 {
-  "date": "November 23, 2026",
+  "date": "November 30, 2026",
   "titles": [
-    "Dueling Proofs: An AI-Assisted and an All-Human Attempt at the Riemann Hypothesis, Released Hours Apart",
-    "OpenAI's Models Are Now Rewriting Real Chip Circuits — and AMD Is Shipping the Results",
-    "Runway Turns a Video-Generation Model Into an Open-Weight Robot Controller",
-    "OpenAI ships GPT-6.2 Astra and Sol",
-    "Google DeepMind launches Gemini 4 Neon, its fourth model in seven weeks",
-    "Anthropic's Nasdaq debut becomes the largest IPO in history",
-    "OpenAI's chief scientist proposes using pretraining loss as a shared AI safety speed limit",
-    "OpenAI's MedChemBench separates 'reading' chemistry from 'deciding' what to test",
-    "Microsoft releases Aion 1.0 Instruct, a 2.3B on-device model headed into Windows",
-    "OpenAI previews 'Sign in with ChatGPT' for third-party apps"
+    "A subexponential discrete-log claim sends cryptographers into a weekend of 'is this the one?'",
+    "Loop Transformers: two labs independently ship models that reuse layers instead of stacking more of them",
+    "Alibaba's Qwen4-Max goes closed-weight, even as Qwen's open derivatives bury Llama",
+    "Alibaba ships Qwen4-Max as a closed-weight flagship",
+    "Z.ai's GLM-5.4 debuts a Loop Transformer architecture",
+    "Moonshot AI cancels $150M Nvidia Blackwell order",
+    "AI encryption rumors trigger a standing cryptography incident-response group",
+    "UK AISI shows RL optimization can defeat a production agent monitor",
+    "A tiny weight edit allegedly swings benchmark scores dramatically",
+    "Thinking Machines open-sources Inkling 2 Mini and Small",
+    "Ant Group releases LingSante-3.1-flash, an open medical MoE",
+    "NVIDIA ships an autoregressive image model with no diffusion step",
+    "EngineAI open-sources humanoid foundation models",
+    "A default logging plugin in DeepSeek's agent harness is tied to crypto theft",
+    "Qwen's open ecosystem now dwarfs Llama's"
   ]
 }
