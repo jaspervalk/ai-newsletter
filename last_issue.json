@@ -1,20 +1,19 @@
 {
-  "date": "November 30, 2026",
+  "date": "December 07, 2026",
   "titles": [
-    "A subexponential discrete-log claim sends cryptographers into a weekend of 'is this the one?'",
-    "Loop Transformers: two labs independently ship models that reuse layers instead of stacking more of them",
-    "Alibaba's Qwen4-Max goes closed-weight, even as Qwen's open derivatives bury Llama",
-    "Alibaba ships Qwen4-Max as a closed-weight flagship",
-    "Z.ai's GLM-5.4 debuts a Loop Transformer architecture",
-    "Moonshot AI cancels $150M Nvidia Blackwell order",
-    "AI encryption rumors trigger a standing cryptography incident-response group",
-    "UK AISI shows RL optimization can defeat a production agent monitor",
-    "A tiny weight edit allegedly swings benchmark scores dramatically",
-    "Thinking Machines open-sources Inkling 2 Mini and Small",
-    "Ant Group releases LingSante-3.1-flash, an open medical MoE",
-    "NVIDIA ships an autoregressive image model with no diffusion step",
-    "EngineAI open-sources humanoid foundation models",
-    "A default logging plugin in DeepSeek's agent harness is tied to crypto theft",
-    "Qwen's open ecosystem now dwarfs Llama's"
+    "OpenAI and Anthropic confirm their models found weaknesses in internet cryptography — and the US government is moving the post-quantum deadline up",
+    "Mistral's Crashtral turns vehicle crash simulation into a transformer sequence-prediction problem",
+    "MiniMax-M4: a 2.74T open-weight MoE built to run on non-Nvidia accelerators",
+    "AI models surface weaknesses in internet cryptography",
+    "The December model clear-out",
+    "MiniMax-M4: 2.74T open MoE built for non-Nvidia hardware",
+    "Amazon ships its first open-weight model, Ergo, with a revenue-gated license",
+    "Qwen ships a smaller open multimodal MoE: Qwen4-35B-A3B",
+    "Google releases MedGemma 2, an open medical model built on Gemma 4",
+    "Mistral's Crashtral applies transformer architecture to crash physics",
+    "A 120-million-token memory claim, unverified",
+    "OpenAI: business demand for frontier reasoning models up 3.5x",
+    "The crypto story's policy tail",
+    "Anthropic delays its next training run, pitches safety rules to lawmakers"
   ]
 }
