@@ -1,19 +1,22 @@
 {
-  "date": "December 07, 2026",
+  "date": "December 14, 2026",
   "titles": [
-    "OpenAI and Anthropic confirm their models found weaknesses in internet cryptography — and the US government is moving the post-quantum deadline up",
-    "Mistral's Crashtral turns vehicle crash simulation into a transformer sequence-prediction problem",
-    "MiniMax-M4: a 2.74T open-weight MoE built to run on non-Nvidia accelerators",
-    "AI models surface weaknesses in internet cryptography",
-    "The December model clear-out",
-    "MiniMax-M4: 2.74T open MoE built for non-Nvidia hardware",
-    "Amazon ships its first open-weight model, Ergo, with a revenue-gated license",
-    "Qwen ships a smaller open multimodal MoE: Qwen4-35B-A3B",
-    "Google releases MedGemma 2, an open medical model built on Gemma 4",
-    "Mistral's Crashtral applies transformer architecture to crash physics",
-    "A 120-million-token memory claim, unverified",
-    "OpenAI: business demand for frontier reasoning models up 3.5x",
-    "The crypto story's policy tail",
-    "Anthropic delays its next training run, pitches safety rules to lawmakers"
+    "A lone mathematician and Claude add the abc conjecture to a three-week Clay-problem streak",
+    "Thinking Machines Lab ships Inkling 2 Mini Base, an open looped-MoE model with no post-training",
+    "An amateur team uses Claude to find two dwarf-planet candidates in a decade of archival telescope images",
+    "OpenAI ships GPT-6.3 Astra with a 24-hour persistent mode",
+    "Kimi K3.1 Pro reportedly matches Claude on cyber-offense tests",
+    "Mistral releases Le Chonk, a trillion-parameter open-weight model",
+    "Google adds Nano Banana 3 and new transcription models",
+    "FM-Pochi-32B: a fully open model with IMO-medal-level math reasoning",
+    "Thinking Machines' Inkling 2 Mini Base ships as an open looped-MoE model",
+    "Cloudflare releases Clef 2, an open-weight \"decision model\"",
+    "Cohere ships open-weight Transcribe 2 speech models",
+    "The abc conjecture and Vojta's conjecture join the Riemann Hypothesis on this month's AI-proof pile",
+    "OpenAI posts a purported disproof of the smooth 4D Poincaré conjecture",
+    "Claude finds a counterexample to the invariant subspace problem",
+    "1,000 Claude agents formalize Fermat's Last Theorem in 29 hours",
+    "Clarivate report calls AI a \"foundational force\" in science",
+    "Anthropic uses Claude to study mysterious cellular \"vault\" particles"
   ]
 }
